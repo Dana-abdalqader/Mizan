@@ -1,0 +1,24 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# .NET
+[Bb]in/
+[Oo]bj/
+TestResults/
+*.user
+
+# Editors
+.vs/
+.idea/
+
+# Angular / Node
+node_modules/
+dist/
+.angular/
+
+# Logs and OS files
+*.log
+Thumbs.db
+.DS_Store
