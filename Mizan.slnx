@@ -1,0 +1,34 @@
+<Solution>
+  <Folder Name="/src/" />
+  <Folder Name="/src/Host/">
+    <Project Path="src/Host/Mizan.Api/Mizan.Api.csproj" />
+    <Project Path="src/Host/Mizan.Worker/Mizan.Worker.csproj" />
+  </Folder>
+  <Folder Name="/src/Modules/" />
+  <Folder Name="/src/Modules/Accounts/">
+    <Project Path="src/Modules/Accounts/Mizan.Accounts.Contracts/Mizan.Accounts.Contracts.csproj" />
+    <Project Path="src/Modules/Accounts/Mizan.Accounts/Mizan.Accounts.csproj" />
+  </Folder>
+  <Folder Name="/src/Modules/Audit/">
+    <Project Path="src/Modules/Audit/Mizan.Audit.Contracts/Mizan.Audit.Contracts.csproj" />
+    <Project Path="src/Modules/Audit/Mizan.Audit/Mizan.Audit.csproj" />
+  </Folder>
+  <Folder Name="/src/Modules/Identity/">
+    <Project Path="src/Modules/Identity/Mizan.Identity.Contracts/Mizan.Identity.Contracts.csproj" />
+    <Project Path="src/Modules/Identity/Mizan.Identity/Mizan.Identity.csproj" />
+  </Folder>
+  <Folder Name="/src/Modules/Ledger/">
+    <Project Path="src/Modules/Ledger/Mizan.Ledger.Contracts/Mizan.Ledger.Contracts.csproj" />
+    <Project Path="src/Modules/Ledger/Mizan.Ledger/Mizan.Ledger.csproj" />
+  </Folder>
+  <Folder Name="/src/Modules/Transfers/">
+    <Project Path="src/Modules/Transfers/Mizan.Transfers.Contracts/Mizan.Transfers.Contracts.csproj" />
+    <Project Path="src/Modules/Transfers/Mizan.Transfers/Mizan.Transfers.csproj" />
+  </Folder>
+  <Folder Name="/src/Shared/">
+    <Project Path="src/Shared/Mizan.SharedKernel/Mizan.SharedKernel.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Mizan.ArchitectureTests/Mizan.ArchitectureTests.csproj" />
+  </Folder>
+</Solution>

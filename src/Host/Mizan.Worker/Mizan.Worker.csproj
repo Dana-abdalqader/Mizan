@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk.Worker">
+
+  <PropertyGroup>
+    <UserSecretsId>dotnet-Mizan.Worker-a20f813f-5237-41f8-ba59-573c76941b25</UserSecretsId>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Extensions.Hosting" Version="10.0.16" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\Modules\Identity\Mizan.Identity\Mizan.Identity.csproj" />
+    <ProjectReference Include="..\..\Modules\Accounts\Mizan.Accounts\Mizan.Accounts.csproj" />
+    <ProjectReference Include="..\..\Modules\Ledger\Mizan.Ledger\Mizan.Ledger.csproj" />
+    <ProjectReference Include="..\..\Modules\Transfers\Mizan.Transfers\Mizan.Transfers.csproj" />
+    <ProjectReference Include="..\..\Modules\Audit\Mizan.Audit\Mizan.Audit.csproj" />
+  </ItemGroup>
+</Project>
