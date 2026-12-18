@@ -1,4 +1,4 @@
-# BankSaaS
+# Mizan
 
 A learning project: a core banking system with a double-entry ledger, safe concurrent transfers and an event-driven back end. It uses fake data only.
 
@@ -10,7 +10,7 @@ A learning project: a core banking system with a double-entry ledger, safe concu
 | --- | --- |
 | API | ASP.NET Core on .NET 10, modular monolith |
 | Data | PostgreSQL, EF Core, Dapper |
-| Read model | MongoDB (from day 8) |
+| Read model | MongoDB  |
 | Messaging | RabbitMQ with an outbox |
 | Cache | Redis |
 | Front end | Angular 22 |
