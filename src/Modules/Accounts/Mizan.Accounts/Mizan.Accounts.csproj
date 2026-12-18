@@ -1,0 +1,7 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <ItemGroup>
+    <ProjectReference Include="..\Mizan.Accounts.Contracts\Mizan.Accounts.Contracts.csproj" />
+  </ItemGroup>
+
+</Project>
