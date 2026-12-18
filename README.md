@@ -25,6 +25,6 @@ You need Docker Desktop.
 
 | Service | Address |
 | --- | --- |
-| PostgreSQL | `localhost:5432` |
+| PostgreSQL | `localhost:5433` |
 | Redis | `localhost:6379` |
 | RabbitMQ | `localhost:5672`, management page at http://localhost:15672 |
