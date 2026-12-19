@@ -29,6 +29,7 @@
     <Project Path="src/Shared/Mizan.SharedKernel/Mizan.SharedKernel.csproj" />
   </Folder>
   <Folder Name="/tests/">
+    <Project Path="tests/Mizan.Api.IntegrationTests/Mizan.Api.IntegrationTests.csproj" />
     <Project Path="tests/Mizan.ArchitectureTests/Mizan.ArchitectureTests.csproj" />
   </Folder>
 </Solution>
