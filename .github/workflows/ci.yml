@@ -1,0 +1,31 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  build-and-test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    steps:
+      - uses: actions/checkout@v4
+
+      # Installs the exact SDK pinned in global.json, so CI and local builds match.
+      - uses: actions/setup-dotnet@v4
+        with:
+          global-json-file: global.json
+
+      - name: Restore
+        run: dotnet restore Mizan.slnx
+
+      - name: Build
+        run: dotnet build Mizan.slnx --configuration Release --no-restore
+
+      # Integration tests start PostgreSQL with Testcontainers; the runner already has Docker.
+      - name: Test
+        run: dotnet test Mizan.slnx --configuration Release --no-build

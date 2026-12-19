@@ -1,4 +1,8 @@
-<Project Sdk="Microsoft.NET.Sdk.Web">
+﻿<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <UserSecretsId>dbf14081-22a9-4453-8c5f-f284f4ddebf8</UserSecretsId>
+  </PropertyGroup>
 
   <ItemGroup>
     <ProjectReference Include="..\..\Modules\Identity\Mizan.Identity\Mizan.Identity.csproj" />
@@ -6,6 +10,10 @@
     <ProjectReference Include="..\..\Modules\Ledger\Mizan.Ledger\Mizan.Ledger.csproj" />
     <ProjectReference Include="..\..\Modules\Transfers\Mizan.Transfers\Mizan.Transfers.csproj" />
     <ProjectReference Include="..\..\Modules\Audit\Mizan.Audit\Mizan.Audit.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="AspNetCore.HealthChecks.NpgSql" Version="9.0.0" />
   </ItemGroup>
 
 </Project>
